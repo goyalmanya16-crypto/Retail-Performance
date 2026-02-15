@@ -1,0 +1,13 @@
+-- Highest number of customers are in NY.
+-- Trek brand solds most of the quantity .
+-- Mountain Bikes category makes the highest revenue.
+-- Trek Domane SLR 9 Disc - 2018 is the highest priced order item in the dataset.
+-- a)Trek Remedy 29 Carbon Frameset - 2016
+b) Trek Silque SLR 8 Women's - 2017
+c) Trek Boone 7 - 2017
+d) Electra Townie Original 7D - 2015/2016
+e) Electra Townie Original 7D EQ - Women's - 2016
+f) Sun Bicycles ElectroLite - 2017
+g) Electra Cruiser 1 (24-Inch) - 2016 these are the most sold bikes in each category.
+-- Road Bikes category contributes the highest revenue 
+-- Baldwin Bikes store make the highest revenue
